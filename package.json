@@ -1,0 +1,19 @@
+{
+  "name": "com.hunterkirito.com.kirito_solutions.datetimepickerui",
+  "version": "1.0.1",
+  "displayName": "Date And Time Picker",
+  "description": "A short description of what your tool does.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Hunter Kirito",
+    "email": "ineffable8055@gmail.com",
+    "url": "https://github.com/HunterKirito8055"
+  },
+  "keywords": [
+    "datetime",
+    "picker"
+  ],
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+  }
+}
